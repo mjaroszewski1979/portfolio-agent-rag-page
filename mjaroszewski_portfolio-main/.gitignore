@@ -1,0 +1,11 @@
+# Dependencies / local tooling
+node_modules/
+.netlify/
+
+# Build output
+dist/
+
+# Local secrets (set real values in the Netlify UI instead)
+.env
+.env.*
+!.env.example

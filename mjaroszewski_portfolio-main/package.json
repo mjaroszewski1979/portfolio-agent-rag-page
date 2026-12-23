@@ -1,0 +1,14 @@
+{
+  "name": "mjaroszewski-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Maciej Jaroszewski — QA & Test Automation Engineer portfolio with a RAG-powered AI assistant (Netlify Functions + Gemini + Supabase pgvector).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "test": "node --test tests/chat-function.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
