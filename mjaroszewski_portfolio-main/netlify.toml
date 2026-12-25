@@ -17,10 +17,6 @@
 
 [functions]
   directory = "netlify/functions"
+  # Zero-dependency Functions v2 source (Request -> Response); esbuild simply
+  # prepares the single chat.mjs entry point.
   node_bundler = "esbuild"
-
-# Przepisywanie adresu: /api/chat -> funkcja chat
-[[redirects]]
-  from = "/api/chat"
-  to = "/.netlify/functions/chat"
-  status = 200
